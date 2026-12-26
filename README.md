@@ -4,6 +4,11 @@ A single-user version of Sole-Trader Companion for tracking second-hand
 sales across Vinted, eBay and anywhere else. One small Flask app serves a
 plain JavaScript front end, and every "database" is its own SQLite file.
 
+<p>
+  <img src="docs/dashboard.png" width="49%" alt="Dashboard">
+  <img src="docs/inventory.png" width="49%" alt="Inventory">
+</p>
+
 It keeps the full STC feature set that matters to one seller:
 
 - **Inventory** grouped by Listings, Sold, Returns and Refunds, with search,
@@ -76,4 +81,4 @@ pytest
 
 ## Licence
 
-AGPL-3.0, the same as the STC project it is derived from.
+AGPL-3.0, the same as [Sole-Trader Companion](https://github.com/JakeFlanagan/Sole-Trader-Companion), which it is based on.
