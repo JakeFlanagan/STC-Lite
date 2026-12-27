@@ -1,6 +1,6 @@
 {
-  "name": "STC Lite",
-  "short_name": "STC Lite",
+  "name": "Trading Companion Lite",
+  "short_name": "Trading Lite",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#14161a",

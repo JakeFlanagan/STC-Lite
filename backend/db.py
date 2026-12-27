@@ -3,7 +3,7 @@
 Every "database" is one standalone SQLite file in DATA_DIR/databases/.
 Exactly one is active at a time (its name is kept in DATA_DIR/.active_db)
 and every request reads and writes that one. The schema is the same one
-the full STC backend uses, so a .db file from either app opens in the
+Sole-Trader Companion uses, so a .db file from either app opens in the
 other without conversion.
 """
 

@@ -75,7 +75,7 @@ function showLock() {
   view.innerHTML = `
     <div class="lock-screen">
       <img src="icons/Icon-192.png" alt="" width="72" height="72">
-      <h2>STC Lite</h2>
+      <h2>Trading Companion Lite</h2>
       <p class="muted">Enter your PIN</p>
       <div id="lock-boxes"></div>
       <div id="lock-feedback" class="feedback"></div>

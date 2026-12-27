@@ -76,7 +76,7 @@ export async function render(container) {
   container.querySelector("#db-import").addEventListener("click", () => {
     openModal(
       `<h3>Import a database</h3>
-       <p class="muted small">Any .db file from STC Lite or the full STC app.</p>
+       <p class="muted small">Any .db file from Trading Companion Lite or Sole-Trader Companion.</p>
        <input type="file" id="dbi-file" accept=".db,.sqlite,.sqlite3,application/vnd.sqlite3">
        <label>Name<input id="dbi-name" placeholder="Defaults to the file name"></label>
        <div class="feedback"></div>

@@ -1,7 +1,7 @@
 services:
-  stc-lite:
-    image: ghcr.io/jakeflanagan/stc-lite:main
-    container_name: stc-lite
+  trading-companion-lite:
+    image: ghcr.io/jakeflanagan/trading-companion-lite:main
+    container_name: trading-companion-lite
     restart: unless-stopped
     ports:
       - "5000:5000"

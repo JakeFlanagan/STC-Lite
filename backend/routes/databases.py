@@ -159,7 +159,7 @@ def export_database():
 @databases_bp.route("/import", methods=["POST"])
 def import_database():
     """Add an uploaded .db file as a new database and switch to it. Works
-    with files exported from here or from the full STC app."""
+    with files exported from here or from Sole-Trader Companion."""
     uploaded = request.files.get("file")
     name = dbm.normalise_db_name(request.form.get("name") or (Path(uploaded.filename).stem if uploaded else ""))
     if uploaded is None:

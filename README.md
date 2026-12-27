@@ -1,4 +1,4 @@
-# STC Lite
+# Trading Companion Lite
 
 A single-user version of Sole-Trader Companion for tracking second-hand
 sales across Vinted, eBay and anywhere else. One small Flask app serves a
@@ -9,7 +9,7 @@ plain JavaScript front end, and every "database" is its own SQLite file.
   <img src="docs/inventory.png" width="49%" alt="Inventory">
 </p>
 
-It keeps the full STC feature set that matters to one seller:
+It keeps the features of the original that matter to one seller:
 
 - **Inventory** grouped by Listings, Sold, Returns and Refunds, with search,
   per-section sorting, archived items, batch "mark packed", CSV import and
@@ -35,7 +35,7 @@ It keeps the full STC feature set that matters to one seller:
   plus a daily automatic backup (last 30 kept), manual backups and restore.
 - **Optional PIN lock**.
 
-Database files use the same schema as the full STC backend, so a `.db` from
+Database files use the same schema as Sole-Trader Companion, so a `.db` from
 either app opens in the other. Older files are upgraded in place the first
 time they are opened.
 
